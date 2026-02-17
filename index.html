@@ -1,0 +1,1397 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Majesty 60 - ماجستي 60 | Gulf Yachts Qatar</title>
+    
+    <!-- External CSS libraries -->
+    <link rel="stylesheet" type="text/css" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="../css/animate.min.css">
+    <link rel="stylesheet" type="text/css" href="../css/bootstrap-submenu.css">
+    <link rel="stylesheet" type="text/css" href="../css/bootstrap-select.min.css">
+    <link rel="stylesheet" type="text/css" href="../css/magnific-popup.css">
+    <link rel="stylesheet" type="text/css" href="../fonts/font-awesome/css/font-awesome.min.css">
+    <link rel="stylesheet" type="text/css" href="../fonts/flaticon/font/flaticon.css">
+    <link rel="stylesheet" type="text/css" href="../fonts/linearicons/style.css">
+    <link rel="stylesheet" type="text/css" href="../css/jquery.mCustomScrollbar.css">
+    <link rel="stylesheet" type="text/css" href="../css/dropzone.css">
+    <link rel="stylesheet" type="text/css" href="../css/slick.css">
+    <link rel="stylesheet" type="text/css" href="../css/lightbox.min.css">
+    <link rel="stylesheet" type="text/css" href="../css/jnoty.css">
+    
+    <!-- Keen Slider CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/keen-slider@latest/keen-slider.min.css" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    
+    <!-- Lightbox CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lightbox2@2/dist/css/lightbox.min.css">
+    
+    <!-- Custom stylesheet -->
+    <link rel="stylesheet" type="text/css" href="../css/sidebar.css">
+    <link rel="stylesheet" type="text/css" href="../css/style-new.css">
+    <link rel="stylesheet" type="text/css" id="style_sheet" href="../css/skins/yellow.css">
+    <link rel="stylesheet" type="text/css" href="../css/seakeeper.css" />
+    
+    <!-- Favicon icon -->
+    <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+    <link rel="icon" href="assets/img/favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="assets/img/favicon.png">
+    
+    <!-- Google fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@100;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    
+    <!-- IE10 viewport hack for Surface/desktop Windows 8 bug -->
+    <link rel="stylesheet" type="text/css" href="../css/ie10-viewport-bug-workaround.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="../js/ie-emulation-modes-warning.js"></script>
+    
+    <style>
+        :root {
+            --primary-color: #DB6626;
+            --secondary-color: #666;
+            --light-bg: #f8f8f8;
+        }
+        
+        body {
+            font-family: 'Cairo', 'Mulish', sans-serif;
+            background: #fff;
+            color: #333;
+        }
+        
+        .main-header {
+            background: #fff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: relative;
+            z-index: 100;
+        }
+        
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('assets/img/banner.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            padding: 200px 0;
+            min-height: 70vh;
+            text-align: center;
+            border-bottom: 2px solid rgba(219,102,38,0.2);
+            position: relative;
+            display: flex;
+            align-items: flex-start;
+            padding-top: 150px;
+        }
+        
+        .hero-section h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            font-weight: 900;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            text-shadow: 0 4px 20px rgba(0,0,0,0.8), 0 0 30px rgba(219,102,38,0.5);
+        }
+        
+        .hero-section p {
+            font-size: 1.3rem;
+            color: #fff;
+            margin-bottom: 0;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+        }
+        
+        .video-section {
+            padding: 40px 0;
+            background: #fff;
+        }
+        
+        .section-header h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 40px;
+            text-align: center;
+        }
+        
+        .video-wrapper {
+            position: relative;
+            max-width: 1000px;
+            margin: 0 auto;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(128,128,128,0.2);
+            border: 2px solid rgba(219,102,38,0.2);
+            cursor: pointer;
+        }
+        
+        .video-wrapper::before {
+            content: '';
+            display: block;
+            padding-top: 56.25%;
+        }
+        
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+            z-index: 1;
+        }
+        
+        .video-wrapper iframe.active {
+            z-index: 10;
+        }
+        
+        .video-thumbnail {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            transition: opacity 0.3s ease, visibility 0.3s ease;
+            z-index: 5;
+        }
+        
+        .video-thumbnail.hidden {
+            opacity: 0;
+            pointer-events: none;
+            visibility: hidden;
+            display: none;
+        }
+        
+        .play-button-overlay {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 80px;
+            height: 80px;
+            background: rgba(219, 102, 38, 0.9);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            z-index: 10;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+        }
+        
+        .play-button-overlay:hover {
+            background: rgba(219, 102, 38, 1);
+            transform: translate(-50%, -50%) scale(1.1);
+            box-shadow: 0 6px 30px rgba(219,102,38,0.5);
+        }
+        
+        .play-button-overlay.hidden {
+            opacity: 0;
+            pointer-events: none;
+            visibility: hidden;
+            display: none;
+        }
+        
+        .play-button-overlay::after {
+            content: '';
+            width: 0;
+            height: 0;
+            border-style: solid;
+            border-width: 15px 0 15px 26px;
+            border-color: transparent transparent transparent #ffffff;
+            margin-left: 5px;
+        }
+        
+        @media (max-width: 768px) {
+            .play-button-overlay {
+                width: 70px;
+                height: 70px;
+            }
+            
+            .play-button-overlay::after {
+                border-width: 12px 0 12px 20px;
+            }
+        }
+        
+        @media (max-width: 575px) {
+            .play-button-overlay {
+                width: 60px;
+                height: 60px;
+            }
+            
+            .play-button-overlay::after {
+                border-width: 10px 0 10px 17px;
+            }
+        }
+        
+        .description-section {
+            padding: 80px 0;
+            background: var(--light-bg);
+        }
+        
+        .description-content {
+            background: #fff;
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(128,128,128,0.1);
+            border: 1px solid rgba(219,102,38,0.1);
+            margin-bottom: 40px;
+        }
+        
+        .description-content p {
+            font-size: 1.2rem;
+            line-height: 2;
+            color: #555;
+            text-align: justify;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .feature-card {
+            background: #fff;
+            padding: 40px 30px;
+            border-radius: 15px;
+            border: 1px solid rgba(128,128,128,0.15);
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(219,102,38,0.2);
+            border-color: var(--primary-color);
+        }
+        
+        .feature-card h3 {
+            color: var(--primary-color);
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        
+        .feature-card p {
+            color: var(--secondary-color);
+            line-height: 1.8;
+        }
+        
+        .carousel-section {
+            padding: 80px 0;
+            background: #fff;
+        }
+        
+        .keen-slider {
+            overflow: hidden;
+            position: relative;
+            user-select: none;
+            touch-action: pan-y;
+            -webkit-tap-highlight-color: transparent;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+        }
+        
+        .keen-slider__slide {
+            position: relative;
+            overflow: hidden;
+            width: 100%;
+            min-height: 400px;
+        }
+        
+        .keen-slider__slide img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+        
+        .keen-slider__slide:hover img {
+            transform: scale(1.05);
+        }
+        
+        .slider-navigation {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            padding: 0 20px;
+            pointer-events: none;
+            z-index: 10;
+        }
+        
+        .slider-arrow {
+            pointer-events: all;
+            width: 50px;
+            height: 50px;
+            background: rgba(255,255,255,0.9);
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        
+        .slider-arrow:hover {
+            background: var(--primary-color);
+            color: white;
+            transform: scale(1.1);
+        }
+        
+        .slider-arrow i {
+            font-size: 20px;
+        }
+        
+        .slider-arrow--left {
+            left: 0;
+        }
+        
+        .slider-arrow--right {
+            right: 0;
+        }
+        
+        .slider-arrow:disabled {
+            opacity: 0.3;
+            cursor: not-allowed;
+        }
+        
+        .dots {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 30px;
+        }
+        
+        .dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: rgba(128,128,128,0.3);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: none;
+            padding: 0;
+        }
+        
+        .dot:hover {
+            background: rgba(219,102,38,0.5);
+        }
+        
+        .dot.active {
+            background: var(--primary-color);
+            width: 30px;
+            border-radius: 6px;
+        }
+        
+        .gallery-grid {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .gallery-item-card {
+            padding: 80px 0;
+            background: var(--light-bg);
+        }
+        
+        .contact-section {
+            padding: 80px 0;
+            background: var(--light-bg);
+        }
+        
+        .contact-info {
+            background: transparent;
+            padding: 50px;
+            border-radius: 20px;
+            color: #333;
+        }
+        
+        .contact-info h3 {
+            color: var(--primary-color);
+            font-size: 2rem;
+            margin-bottom: 30px;
+            font-weight: 700;
+        }
+        
+        .contact-card {
+            background: #fff;
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(128,128,128,0.15);
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+        
+        .contact-card:hover {
+            background: #fff;
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(219,102,38,0.2);
+            border-color: var(--primary-color);
+        }
+        
+        .contact-card a {
+            color: #333;
+            text-decoration: none;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            direction: ltr;
+        }
+        
+        .contact-card a:hover {
+            color: var(--primary-color);
+        }
+        
+        .contact-card i {
+            font-size: 2rem;
+            color: var(--primary-color);
+        }
+        
+        .whatsapp-icon {
+            font-size: 2rem;
+        }
+        
+        footer {
+            background: linear-gradient(180deg, rgba(248,248,248,1) 0%, rgba(240,240,240,1) 100%);
+            padding: 0;
+            text-align: center;
+            border-top: 1px solid rgba(219,102,38,0.2);
+        }
+        
+        footer p {
+            color: var(--secondary-color);
+            margin: 0;
+        }
+        
+        .sticky-whatsapp {
+            position: fixed;
+            right: 30px;
+            bottom: 110px;
+            z-index: 1000;
+        }
+        
+        .whatsapp-main-btn {
+            width: 60px;
+            height: 60px;
+            background: var(--primary-color);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 30px;
+            box-shadow: 0 4px 15px rgba(219, 102, 38, 0.4);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+        }
+        
+        .whatsapp-main-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 25px rgba(219, 102, 38, 0.6);
+        }
+        
+        .whatsapp-main-btn.active {
+            background: var(--secondary-color);
+        }
+        
+        .whatsapp-options {
+            position: absolute;
+            bottom: 70px;
+            right: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(10px);
+            transition: all 0.3s ease;
+        }
+        
+        .whatsapp-options.active {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+        
+        .whatsapp-option {
+            background: white;
+            padding: 12px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            color: #333;
+            font-size: 14px;
+            font-weight: 600;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            white-space: nowrap;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            direction: ltr;
+            border: 2px solid var(--primary-color);
+        }
+        
+        .whatsapp-option:hover {
+            background: var(--primary-color);
+            color: white;
+            transform: translateX(-5px);
+            box-shadow: 0 6px 20px rgba(219, 102, 38, 0.3);
+        }
+        
+        .whatsapp-option i {
+            font-size: 18px;
+            color: var(--primary-color);
+        }
+        
+        .whatsapp-option:hover i {
+            color: white;
+        }
+        
+        /* Responsive Design - Mobile First Approach */
+        
+        /* Extra Small Devices (phones, less than 576px) */
+        @media (max-width: 575px) {
+            .hero-section {
+                padding: 40px 0 30px;
+                min-height: 40vh;
+            }
+            
+            .hero-section h1 {
+                font-size: 1.75rem;
+                line-height: 1.3;
+            }
+            
+            .hero-section p {
+                font-size: 0.95rem;
+            }
+            
+            .video-section,
+            .carousel-section,
+            .description-section,
+            .contact-section {
+                padding: 50px 0;
+            }
+            
+            .section-header h2 {
+                font-size: 1.5rem;
+                margin-bottom: 25px;
+            }
+            
+            .description-content {
+                padding: 25px 15px;
+                margin-bottom: 25px;
+            }
+            
+            .description-content p {
+                font-size: 1rem;
+                line-height: 1.7;
+            }
+            
+            .features-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+                margin-top: 25px;
+            }
+            
+            .feature-card {
+                padding: 25px 20px;
+            }
+            
+            .feature-card h3 {
+                font-size: 1.2rem;
+            }
+            
+            .feature-card p {
+                font-size: 0.95rem;
+            }
+            
+            .keen-slider__slide {
+                min-height: 250px;
+            }
+            
+            .keen-slider__slide img {
+                height: 250px;
+            }
+            
+            .slider-arrow {
+                width: 40px;
+                height: 40px;
+            }
+            
+            .slider-arrow i {
+                font-size: 16px;
+            }
+            
+            .dots {
+                margin-top: 20px;
+                gap: 8px;
+            }
+            
+            .dot {
+                width: 10px;
+                height: 10px;
+            }
+            
+            .dot.active {
+                width: 25px;
+            }
+            
+            .contact-info {
+                padding: 20px 10px;
+            }
+            
+            .contact-card {
+                padding: 20px;
+                margin-bottom: 15px;
+            }
+            
+            .contact-card a {
+                font-size: 1rem;
+                gap: 10px;
+            }
+            
+            .contact-card i {
+                font-size: 1.5rem;
+            }
+            
+            .sticky-whatsapp {
+                right: 10px;
+                bottom: 90px;
+                gap: 8px;
+            }
+            
+            .whatsapp-btn {
+                width: 45px;
+                height: 45px;
+                font-size: 20px;
+            }
+            
+            .whatsapp-btn::after {
+                display: none;
+            }
+        }
+        
+        /* Small Devices (landscape phones, 576px and up) */
+        @media (min-width: 576px) and (max-width: 767px) {
+            .hero-section h1 {
+                font-size: 2.25rem;
+            }
+            
+            .hero-section p {
+                font-size: 1.1rem;
+            }
+            
+            .section-header h2 {
+                font-size: 1.75rem;
+            }
+            
+            .description-content {
+                padding: 35px 25px;
+            }
+            
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 25px;
+            }
+            
+            .keen-slider__slide {
+                min-height: 300px;
+            }
+            
+            .keen-slider__slide img {
+                height: 300px;
+            }
+        }
+        
+        /* Medium Devices (tablets, 768px and up) */
+        @media (min-width: 768px) and (max-width: 991px) {
+            .hero-section h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero-section p {
+                font-size: 1.15rem;
+            }
+            
+            .section-header h2 {
+                font-size: 2rem;
+            }
+            
+            .description-content {
+                padding: 40px 30px;
+            }
+            
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .keen-slider__slide {
+                min-height: 350px;
+            }
+            
+            .keen-slider__slide img {
+                height: 350px;
+            }
+            
+            .sticky-whatsapp {
+                right: 20px;
+                bottom: 100px;
+            }
+            
+            .whatsapp-btn::after {
+                display: none;
+            }
+        }
+        
+        /* Large Devices (desktops, 992px and up) */
+        @media (min-width: 992px) and (max-width: 1199px) {
+            .hero-section h1 {
+                font-size: 3rem;
+            }
+            
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        /* Extra Large Devices (large desktops, 1200px and up) */
+        @media (min-width: 1200px) {
+            .container {
+                max-width: 1140px;
+            }
+        }
+        
+        /* Ultra Wide Screens (1400px and up) */
+        @media (min-width: 1400px) {
+            .container {
+                max-width: 1320px;
+            }
+            
+            .hero-section h1 {
+                font-size: 4rem;
+            }
+            
+            .section-header h2 {
+                font-size: 3rem;
+            }
+        }
+        
+        /* Very Small Mobile Devices (less than 360px) */
+        @media (max-width: 359px) {
+            .hero-section h1 {
+                font-size: 1.5rem;
+            }
+            
+            .hero-section p {
+                font-size: 0.85rem;
+            }
+            
+            .section-header h2 {
+                font-size: 1.3rem;
+            }
+            
+            .description-content p {
+                font-size: 0.9rem;
+            }
+            
+            .feature-card {
+                padding: 20px 15px;
+            }
+            
+            .slider-arrow {
+                width: 35px;
+                height: 35px;
+            }
+            
+            .slider-arrow i {
+                font-size: 14px;
+            }
+            
+            .whatsapp-btn {
+                width: 40px;
+                height: 40px;
+                font-size: 18px;
+            }
+        }
+        
+        /* Landscape Orientation */
+        @media (max-height: 500px) and (orientation: landscape) {
+            .hero-section {
+                padding: 40px 0 30px;
+            }
+            
+            .video-section,
+            .carousel-section,
+            .description-section,
+            .contact-section {
+                padding: 40px 0;
+            }
+            
+            .sticky-whatsapp {
+                bottom: 85px;
+            }
+        }
+        
+        /* Print Styles */
+        @media print {
+            .sticky-whatsapp,
+            .slider-navigation,
+            .dots {
+                display: none;
+            }
+            
+            .hero-section,
+            .video-section,
+            .description-section,
+            .carousel-section,
+            .contact-section {
+                page-break-inside: avoid;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .sticky-whatsapp {
+                right: 15px;
+                bottom: 95px;
+                gap: 10px;
+            }
+            
+            .whatsapp-btn {
+                width: 50px;
+                height: 50px;
+                font-size: 24px;
+            }
+            
+            .whatsapp-btn::after {
+                display: none;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .hero-section h1 {
+                font-size: 2rem;
+            }
+            
+            .hero-section p {
+                font-size: 1rem;
+            }
+            
+            .section-header h2 {
+                font-size: 1.8rem;
+            }
+            
+            .description-content,
+            .contact-info {
+                padding: 30px 20px;
+            }
+            
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1401118040636835');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1401118040636835&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+<body>
+    <!-- Main header start -->
+    <header class="main-header sticky-header sh-2">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-light">
+                <a class="navbar-brand company-logo-2" href="../index.html"> <img src="../img/logos/black-logo.png" alt="logo"> </a> 
+            </nav>
+        </div>
+    </header>
+    <!-- Main header end -->
+    
+    <!-- Sticky WhatsApp Button -->
+    <div class="sticky-whatsapp">
+        <div class="whatsapp-options" id="whatsappOptions">
+            <a href="https://wa.me/+97466310183" class="whatsapp-option" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>+974 6631 0183</span>
+            </a>
+            <a href="https://wa.me/+97459989983" class="whatsapp-option" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>+974 5998 9983</span>
+            </a>
+        </div>
+        <button class="whatsapp-main-btn" id="whatsappMainBtn">
+            <i class="fa-brands fa-whatsapp"></i>
+        </button>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <h1>عرض تفصيلي داخل يخت ماجستي 60</h1>
+            <p>مع أدوارد شقرة - المدير العام لشركة يخوت الخليج</p>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="video-section">
+        <div class="container">
+            <div class="video-wrapper" id="videoWrapper">
+                <div class="video-thumbnail" id="videoThumbnail" style="background-image: url('https://img.youtube.com/vi/kDwUpr2v9xc/maxresdefault.jpg');">
+                    <div class="play-button-overlay" id="playButton"></div>
+                </div>
+                <iframe 
+                    id="youtubeVideo"
+                    src="" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Description Section -->
+    <section class="description-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>لماذا ماجستي 60 يستحق الاهتمام</h2>
+            </div>
+            <div class="description-content">
+                <p>
+                ماجستي 60 يُقدّم تجربة يخت تجمع بين سهولة التحكم في حجم متوسط (~18.4 م) وبين كافة مزايا اليخوت الفاخرة: تصميم أنيق، راحة داخلية وخارجية، مرونة في التخطيط الداخلي، وأجواء مثالية للترفيه أو الاسترخاء. سواء للإبحار في المياه الخليجية، البحر الأبيض المتوسط أو رحلات بحرية قصيرة/متوسطة — ماجستي 60 يلبّي طموحات الباحثين عن أعلى مستوى من الرفاهية مع إدارة عملية لليخت. </p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>التصميم الخارجي</h3>
+                    <p>تصميم خارجي أنيق بطول إجمالي 18.39 متر — شكل يجذب الأنظار أينما مرّ. </p>
+                </div>
+                <div class="feature-card">
+                    <h3>منصة الحياة البحرية</h3>
+                    <p>منصة سباحة واسعة + أبواب جانبية اختيارية لتسهيل الصعود والنزول، مثالي لحياة بحرية مريحة.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>مساحات الترفيه الخارجية</h3>
+                    <p>مساحات خارجية مريحة: كوكتور خلفي وفلاي بريدج مثالية للاسترخاء أو حفلات البحر.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>مرونة التخطيط الداخلي</h3>
+                    <p>تخطيطات داخلية مرنة: 2 إلى 3 كبائن ضيوف + مقصورة طاقم. كل كبينة مع حمام خاص — مثالية للعائلات أو الضيوف.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carousel Section -->
+    <section class="carousel-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>معرض الصور</h2>
+            </div>
+            
+            <div class="gallery-grid">
+                <div id="keen-slider" class="keen-slider">
+                    <div class="keen-slider__slide">
+                        <a href="assets/img/carousel/1.jpg" data-lightbox="yacht-gallery">
+                            <img src="assets/img/carousel/1.jpg" alt="Majesty 72 - Image 1">
+                        </a>
+                    </div>
+                    <div class="keen-slider__slide">
+                        <a href="assets/img/carousel/2.jpg" data-lightbox="yacht-gallery">
+                            <img src="assets/img/carousel/2.jpg" alt="Majesty 72 - Image 2">
+                        </a>
+                    </div>
+                    <div class="keen-slider__slide">
+                        <a href="assets/img/carousel/3.jpg" data-lightbox="yacht-gallery">
+                            <img src="assets/img/carousel/3.jpg" alt="Majesty 72 - Image 3">
+                        </a>
+                    </div>
+                    <div class="keen-slider__slide">
+                        <a href="assets/img/carousel/4.jpg" data-lightbox="yacht-gallery">
+                            <img src="assets/img/carousel/4.jpg" alt="Majesty 72 - Image 4">
+                        </a>
+                    </div>
+                    <div class="keen-slider__slide">
+                        <a href="assets/img/carousel/5.jpg" data-lightbox="yacht-gallery">
+                            <img src="assets/img/carousel/5.jpg" alt="Majesty 72 - Image 5">
+                        </a>
+                    </div>
+                    <div class="keen-slider__slide">
+                        <a href="assets/img/carousel/6.jpg" data-lightbox="yacht-gallery">
+                            <img src="assets/img/carousel/6.jpg" alt="Majesty 72 - Image 6">
+                        </a>
+                    </div>
+                    <div class="keen-slider__slide">
+                        <a href="assets/img/carousel/7.jpg" data-lightbox="yacht-gallery">
+                            <img src="assets/img/carousel/7.jpg" alt="Majesty 72 - Image 7">
+                        </a>
+                    </div>
+                    <div class="keen-slider__slide">
+                        <a href="assets/img/carousel/8.jpg" data-lightbox="yacht-gallery">
+                            <img src="assets/img/carousel/8.jpg" alt="Majesty 72 - Image 8">
+                        </a>
+                    </div>
+                    
+                    <div class="slider-navigation">
+                        <button class="slider-arrow slider-arrow--left" id="arrow-left">
+                            <i class="fa fa-chevron-right"></i>
+                        </button>
+                        <button class="slider-arrow slider-arrow--right" id="arrow-right">
+                            <i class="fa fa-chevron-left"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="dots" id="dots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <!-- <section class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>تواصل معنا</h2>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8 col-md-10">
+                    <div class="contact-info">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="contact-card">
+                                    <a href="https://wa.me/+97466310183" target="_blank">
+                                        <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+                                        <span>+974 6631 0183</span>
+                                    </a>
+                                </div>
+                            </div>
+                            
+                            <div class="col-md-6">
+                                <div class="contact-card">
+                                    <a href="https://wa.me/+97459989983" target="_blank">
+                                        <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+                                        <span>+974 5998 9983</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Footer start -->
+    <footer class="footer">
+        <div class="lines">
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+        </div>
+        <div class="clearfix"></div>
+        <div class="footer-inner">
+            <div class="container">
+                <div class="row">
+                    <div class="col-xl-4 col-lg-3 col-md-6 col-sm-6">
+                        <div class="footer-item clearfix">
+                            <img src="../img/logos/black-logo.png" alt="logo" class="f-logo">
+                            <div class="s-border"></div>
+                            <div class="m-border"></div>
+                            <div class="text">
+                                <P class="mb-0">Gulf Yachts W.L.L, Qatari Company, Established in 2013 became one of the leading yacht companies in Qatar. Gulf Yachts is a turnkey, single-source solution to the boating and yachting industry and is the premier dealership for leading yacht brands in Doha.</P>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-4 col-lg-3 col-md-6 col-sm-6">
+                        <div class="footer-item clearfix">
+                            <h4>
+                                Contact Info
+                            </h4>
+                            <div class="s-border"></div>
+                            <div class="m-border"></div>
+                            <ul class="contact-info">
+                                <li> <i class="flaticon-pin"></i>Old Doha Port, Building B30, Shops 01&02, Doha, Qatar </li>
+                                <li> <i class="flaticon-mail"></i><a href="mailto:mail@gulf-yachts.com">mail@gulf-yachts.com</a> </li>
+                                <li> <i class="flaticon-phone"></i><a href="tel:+97444146643">&#x202A;+974 4414 6643&#x202C;</a> </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6">
+                        <div class="footer-item clearfix">
+                            <div class="footer-gallery clearfix">
+                                <h4>Brands</h4>
+                                <div class="s-border"></div>
+                                <div class="m-border"></div>
+                                <ul>
+                                    <li> <a href="../brands/majesty.html"><img src="../img/boats/upcoming/Majesty-112-Terrace/1.jpg" alt="Majesty-112-Terrace" title="Majesty"></a> </li>
+                                    <li> <a href="../brands/majesty.html"><img src="../img/boats/upcoming/Majesty-100/1.jpg" alt="Majesty-100-Terrace" title="Majesty"></a> </li>
+                                    <li> <a href="../brands/oryx.html"><img src="../img/boats/upcoming/Oryx-37FX/1.jpg" alt="Oryx-37FX" title="Oryx"></a> </li>
+                                    <li> <a href="../brands/oryx.html"><img src="../img/boats/upcoming/Oryx-47LX/1.jpg" alt="Oryx-47LX" title="Oryx"></a> </li>
+                                    <li> <a href="../brands/silvercat.html"><img src="../img/boats/upcoming/SilverCat-35CC/1.jpg" alt="SilverCat-35CC" title="Silvercat"></a> </li>
+                                    <li> <a href="../brands/silvercat.html"><img src="../img/boats/upcoming/SilverCat-35CX/1.jpg" alt="SilverCat-35CX" title="Silvercat"></a> </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="sub-footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6 col-md-6">
+                        <p class="copy">© 2025 <a href="#">Gulf Yachts.</a> All Rights Reserved.</p>
+                    </div>
+                    <div class="col-lg-6 col-md-6">
+                        <div class="social-media clearfix">
+                            <div class="social-list">
+                                <div class="icon facebook">
+                                    <a href="https://www.facebook.com/GulfYachts/" target="_blank">
+                                        <div class="tooltip">Facebook</div>
+                                        <span><i class="fa-brands fa-facebook-f"></i></span> 
+                                    </a>
+                                </div>
+                                <div class="icon snapchat">
+                                    <a href="https://www.snapchat.com/add/gulf_yachts" target="_blank">
+                                        <div class="tooltip">Snapchat</div>
+                                        <span><i class="fa-brands fa-snapchat-ghost"></i></span> 
+                                    </a>
+                                </div>
+                                <div class="icon instagram">
+                                    <a href="https://www.instagram.com/gulf_yachts/" target="_blank">
+                                        <div class="tooltip">Instagram</div>
+                                        <span><i class="fa-brands fa-instagram"></i></span> 
+                                    </a>
+                                </div>
+                                <div class="icon linkedin">
+                                    <a href="https://www.linkedin.com/company/gulf-yachts-wll/?originalSubdomain=qa" target="_blank">
+                                        <div class="tooltip">Linkedin</div>
+                                        <span><i class="fa-brands fa-linkedin-in"></i></span> 
+                                    </a>
+                                </div>
+                                <div class="icon youtube mr-0">
+                                    <a href="https://www.youtube.com/channel/UCOZXMCBIF9fB4LSYxkQC0PQ" target="_blank">
+                                        <div class="tooltip">Youtube</div>
+                                        <span><i class="fa-brands fa-youtube"></i></span> 
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Footer end -->
+
+    <!-- Keen Slider JS -->
+    <script src="https://cdn.jsdelivr.net/npm/keen-slider@latest/keen-slider.min.js"></script>
+    
+    <!-- Lightbox JS -->
+    <script src="https://cdn.jsdelivr.net/npm/lightbox2@2/dist/js/lightbox.min.js"></script>
+    
+    <script>
+        // Video Player Functionality
+        document.addEventListener('DOMContentLoaded', () => {
+            const videoWrapper = document.getElementById('videoWrapper');
+            const videoThumbnail = document.getElementById('videoThumbnail');
+            const playButton = document.getElementById('playButton');
+            const youtubeVideo = document.getElementById('youtubeVideo');
+            
+            // Handle play button click
+            function playVideo() {
+                // Set iframe src with autoplay parameter
+                youtubeVideo.src = 'https://www.youtube.com/embed/kDwUpr2v9xc?autoplay=1&rel=0&modestbranding=1';
+                // Add active class to iframe to bring it to front
+                youtubeVideo.classList.add('active');
+                // Hide thumbnail and play button completely
+                videoThumbnail.classList.add('hidden');
+                playButton.classList.add('hidden');
+                // Remove click events from wrapper to allow YouTube controls to work
+                videoWrapper.style.cursor = 'default';
+            }
+            
+            // Add click event to play button
+            if (playButton) {
+                playButton.addEventListener('click', playVideo);
+                // Also add touch event for mobile
+                playButton.addEventListener('touchend', (e) => {
+                    e.preventDefault();
+                    playVideo();
+                });
+            }
+            
+            // Add click event to thumbnail
+            if (videoThumbnail) {
+                videoThumbnail.addEventListener('click', playVideo);
+                videoThumbnail.addEventListener('touchend', (e) => {
+                    e.preventDefault();
+                    playVideo();
+                });
+            }
+            
+            // Add click event to wrapper
+            if (videoWrapper) {
+                videoWrapper.addEventListener('click', (e) => {
+                    // Only play if thumbnail is visible
+                    if (!videoThumbnail.classList.contains('hidden')) {
+                        e.preventDefault();
+                        playVideo();
+                    }
+                    // Otherwise, let YouTube handle the click
+                });
+                
+                // Also handle touch events
+                videoWrapper.addEventListener('touchstart', (e) => {
+                    if (!videoThumbnail.classList.contains('hidden')) {
+                        e.preventDefault();
+                    }
+                });
+            }
+        });
+        
+        document.addEventListener('DOMContentLoaded', () => {
+    const whatsappMainBtn = document.getElementById('whatsappMainBtn');
+    const whatsappOptions = document.getElementById('whatsappOptions');
+    
+    whatsappMainBtn.addEventListener('click', () => {
+      // Fire Meta Pixel event when main button is clicked
+      fbq('track', 'Lead', {
+        method: 'WhatsApp',
+        button: 'Main Button Opened Options'
+      });
+
+      // Toggle UI
+      whatsappMainBtn.classList.toggle('active');
+      whatsappOptions.classList.toggle('active');
+    });
+    
+    // Close options when clicking outside
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest('.sticky-whatsapp')) {
+        whatsappMainBtn.classList.remove('active');
+        whatsappOptions.classList.remove('active');
+      }
+    });
+  });
+
+        
+        // Keen Slider initialization
+        document.addEventListener('DOMContentLoaded', () => {
+            const container = document.getElementById('keen-slider');
+            const dotsContainer = document.getElementById('dots');
+            const arrowLeft = document.getElementById('arrow-left');
+            const arrowRight = document.getElementById('arrow-right');
+            
+            const slider = new KeenSlider(container, {
+                loop: true,
+                rtl: true,
+                slides: {
+                    perView: 1,
+                    spacing: 15,
+                },
+                created: (s) => {
+                    // Create dots
+                    for (let i = 0; i < s.track.details.slides.length; i++) {
+                        const dot = document.createElement('button');
+                        dot.classList.add('dot');
+                        dot.addEventListener('click', () => s.moveToIdx(i));
+                        dotsContainer.appendChild(dot);
+                    }
+                    updateClasses(s);
+                },
+                slideChanged: (s) => {
+                    updateClasses(s);
+                },
+            });
+            
+            // Arrow navigation
+            arrowLeft.addEventListener('click', () => slider.prev());
+            arrowRight.addEventListener('click', () => slider.next());
+            
+            // Update active dot and arrow states
+            function updateClasses(s) {
+                const dots = dotsContainer.querySelectorAll('.dot');
+                dots.forEach((dot, idx) => {
+                    dot.classList.toggle('active', s.track.details.rel === idx);
+                });
+                
+                arrowLeft.disabled = s.track.details.rel === 0 && !s.options.loop;
+                arrowRight.disabled = s.track.details.rel === s.track.details.slides.length - 1 && !s.options.loop;
+            }
+            
+            // Auto play
+            let autoplayInterval = setInterval(() => {
+                slider.prev();
+            }, 4000);
+            
+            // Pause on hover
+            container.addEventListener('mouseenter', () => {
+                clearInterval(autoplayInterval);
+            });
+            
+            container.addEventListener('mouseleave', () => {
+                autoplayInterval = setInterval(() => {
+                    slider.prev();
+                }, 4000);
+            });
+        });
+    </script>
+    
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/jquery.min.js"></script>
+    <script src="../js/popper.min.js"></script>
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/bootstrap-submenu.js"></script>
+    <script src="../js/rangeslider.js"></script>
+    <script src="../js/jquery.mb.YTPlayer.js"></script>
+    <script src="../js/bootstrap-select.min.js"></script>
+    <script src="../js/jquery.easing.1.3.js"></script>
+    <script src="../js/jquery.scrollUp.js"></script>
+    <script src="../js/jquery.mCustomScrollbar.concat.min.js"></script>
+    <script src="../js/dropzone.js"></script>
+    <script src="../js/slick.min.js"></script>
+    <script src="../js/jquery.filterizr.js"></script>
+    <script src="../js/jquery.magnific-popup.min.js"></script>
+    <script src="../js/jquery.countdown.js"></script>
+    <script src="../js/jquery.mousewheel.min.js"></script>
+    <script src="../js/lightgallery-all.js"></script>
+    <script src="../js/jnoty.js"></script>
+    <script src="../js/sidebar.js"></script>
+    <script src="../js/app.js"></script>
+    
+    <!-- IE10 viewport hack for Surface/desktop Windows 8 bug -->
+    <script src="../js/ie10-viewport-bug-workaround.js"></script>
+    
+    <!-- Custom javascript -->
+    <script src="../js/ie10-viewport-bug-workaround.js"></script>
+</body>
+</html>
